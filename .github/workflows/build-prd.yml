@@ -27,5 +27,3 @@ jobs:
             ]
           }
         }
-    secrets:
-      AUTOMATION_APP_PRIVATE_KEY: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
